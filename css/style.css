@@ -8,3 +8,84 @@ a{
     color: black; /* altera a cor de todos os links das páginas */
 }
 
+/*==============================================================================
+                                HEADER
+================================================================================
+*/
+header {
+  padding: 3vw 10vw 3vw 10vw;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav h1{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+header nav ul {
+  display: flex;
+}
+header nav ul li {
+  margin: 10px;
+}
+header nav ul li.atual a{
+  color: #FB2E86;
+}
+section.banner{
+  display: flex;
+  background-color: #f2f0ff;
+  padding: 3vw 10vw 3vw 10vw;
+}
+section.banner div p.destaque {
+  color: #FB2E86;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+section.banner div h2 {
+  font-weight: bold;
+  font-size: 2.9rem;
+}
+section.banner div p {
+  font-size: 0.7rem;
+  color: #8a8fb9;
+}
+section.banner div p button {
+  background-color: #FB2E86;
+  color: white;
+  padding: 10px;
+  margin: 5vw 0 0 0;
+  border-radius: 0.1rem;
+  width: 10rem;
+}
+section.banner div.imagem {
+  width: 40% ;
+  margin: 0 0 0 10% ;
+}
+/*==============================================================================
+                                PRODUTOS
+================================================================================
+*/
+
+section.produtos {
+  padding: 3vw 10vw;
+}
+section.produtos h3 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a0b5b;
+  margin: 3vw;
+}
+section.produtos ul {
+  display: flex ;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+section.produtos ul li {
+  width: 30%;
+}
+section.produtos ul li p{
+  background-color: #f7f7f7;
+}
