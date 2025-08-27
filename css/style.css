@@ -3,54 +3,69 @@
   font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-a{
-    text-decoration: none; /* remove o sublinhado dos links */
-    color: black; /* altera a cor de todos os links das páginas */
+
+a {
+  text-decoration: none;
+  /* remove o sublinhado dos links */
+  color: black;
+  /* altera a cor de todos os links das páginas */
 }
 
 /*==============================================================================
                                 HEADER
 ================================================================================
 */
+
 header {
   padding: 3vw 10vw 3vw 10vw;
 }
+
 header nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-header nav h1{
+
+header nav h1 {
   font-size: 1.5rem;
   font-weight: bold;
 }
+
 header nav ul {
   display: flex;
 }
+
 header nav ul li {
   margin: 10px;
 }
-header nav ul li.atual a{
+
+header nav ul li.atual a {
   color: #FB2E86;
 }
-section.banner{
+
+section.banner {
   display: flex;
   background-color: #f2f0ff;
   padding: 3vw 10vw 3vw 10vw;
 }
+
 section.banner div p.destaque {
   color: #FB2E86;
   font-weight: bold;
   font-size: 0.9rem;
 }
+
 section.banner div h2 {
   font-weight: bold;
   font-size: 2.9rem;
 }
+
 section.banner div p {
-  font-size: 0.7rem;
+  font-size: 1rem;
   color: #8a8fb9;
+
 }
+
 section.banner div p button {
   background-color: #FB2E86;
   color: white;
@@ -59,10 +74,12 @@ section.banner div p button {
   border-radius: 0.1rem;
   width: 10rem;
 }
+
 section.banner div.imagem {
-  width: 40% ;
-  margin: 0 0 0 10% ;
+  width: 40%;
+  margin: 0 0 0 10%;
 }
+
 /*==============================================================================
                                 PRODUTOS
 ================================================================================
@@ -71,6 +88,7 @@ section.banner div.imagem {
 section.produtos {
   padding: 3vw 10vw;
 }
+
 section.produtos h3 {
   text-align: center;
   font-size: 2.5rem;
@@ -78,14 +96,91 @@ section.produtos h3 {
   color: #1a0b5b;
   margin: 3vw;
 }
+
 section.produtos ul {
-  display: flex ;
+  display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
+
 }
+
 section.produtos ul li {
   width: 30%;
 }
-section.produtos ul li p{
+
+section.produtos ul li p {
   background-color: #f7f7f7;
+}
+
+section.produtos ul li img {
+  background-color: #F7F7F7;
+  text-align: center;
+}
+
+section.produtos ul li h3 {
+  color: #1a0b5b;
+  font-size: 0.7rem;
+}
+
+/*==============================================================================
+                              INVITE
+================================================================================
+*/
+
+section.invite {
+  padding: 3vw 10vw;
+  background: url(../src/images/back-section-update.png);
+  text-align: center;
+  background-position: center;
+}
+
+section.invite h2 {
+  font-size: 1.8rem;
+  color: #151875;
+  font-weight: bold;
+  margin: 2vw;
+}
+
+section.invite button {
+  color: white;
+  background-color: #FB2E86;
+  padding: 1.5vw;
+  margin: 1vw 0 0 0;
+  border-radius: 0.2rem;
+  width: 25%;
+}
+
+/*==============================================================================
+                                FOOTER
+================================================================================
+*/
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 3vw 10vw;
+  background-color: #eeeffb;
+}
+
+footer div h2 {
+  font-size: 2.0rem;
+  font-weight: bold;
+  margin: 1vw;
+}
+
+footer div p {
+  padding: 7px;
+  color: #8A8FB9;
+}
+
+footer div h3 {
+  font-size: 1,5rem;
+  font-weight: bold;
+  
+}
+
+footer ul li a {
+  color: #8A8FB9;
+  font-family: "Ag paragraph text";
+  line-height: 2vw;
 }
